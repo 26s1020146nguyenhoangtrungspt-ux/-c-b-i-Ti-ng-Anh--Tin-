@@ -1,0 +1,6 @@
+{
+  "name": "CS Reading & Note Studio",
+  "description": "Đọc đoạn văn Tin học tiếng Anh cơ bản, tra nhanh từ khóa chuyên ngành, ghi chú tóm tắt ý chính và tự tạo câu hỏi ôn tập lưu trữ qua localStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
